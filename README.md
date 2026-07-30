@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E9AAF,50:CBC0D3,100:EFB6C8&height=200&section=header&text=Hi,%20I'm%20Wendy!%20%F0%9F%91%8B&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
 
-<h1>Xuewen Guo</h1>
+<h1>Xuewen (Wendy) Guo</h1>
 
 <h3>Materials Science × Biomaterials × Applied Chemistry</h3>
 
@@ -60,7 +60,7 @@ Looking for opportunities in:
 ### 🎭🎬🏊🧗🍳 Beyond the lab
 
 - 🎭 Will book a ticket for a musical with zero hesitation, budget be damned
-- 🎬 Can and will talk about film formats (yes, 70mm) way longer than socially acceptable
+- 🎬 Can and will talk about film formats way longer than socially acceptable
 - 🏊 The pool is my therapist and it doesn't even charge co-pay
 - 🧗 If there's a wall, it exists to be climbed — no further questions
 - 🍳 中华美食小当家本当家 — give me a wok and get out of the kitchen
